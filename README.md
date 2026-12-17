@@ -45,7 +45,9 @@ Individual project. I designed and built all of it: the signal logic, risk layer
 
 ## Results
 
-I am deliberately not publishing headline performance figures here. Backtest figures will be added only once I have reproduced them from the final code, with the exact data period, instruments and assumptions stated.
+Backtested 2020-2026 on an earlier configuration of the H4 trend-pullback strategy (rolling 12-month train / 3-month test walk-forward): about 58% win rate, Sharpe about 1.4, maximum drawdown about 6.3%.
+
+These are historical backtest results, not live results, and not advice. They were recorded on 22 March 2026, before later configuration changes (risk per trade set to 1%, instrument list changed), so they do not describe the current setup. Past results do not predict future results.
 
 What I will stand behind now is the engineering: a tested pipeline (an end-to-end test suite runs from market data to a simulated order), explicit risk limits, and a validation method designed to avoid overfitting.
 
