@@ -2,7 +2,7 @@
 
 An automated, rules-based trading system for FX and metals, with a backtesting and walk-forward validation framework.
 
-> **Educational, not financial advice.** This is a description of a personal engineering project. It is not a recommendation to trade, and nothing here should be read as investment advice. Trading carries a risk of loss. There is no source code in this repository, and no live or backtest performance claims are made.
+> **Educational, not financial advice.** This is a description of a personal engineering project. It is not a recommendation to trade, and nothing here should be read as investment advice. Trading carries a risk of loss. There is no source code in this repository,. The only performance figures are the clearly labelled historical backtest results in the Results section.
 
 ## What it does
 
